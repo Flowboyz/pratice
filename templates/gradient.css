@@ -1,0 +1,25 @@
+body{
+    height:90vh;
+    background: linear-gradient(45deg,
+        #34495e,
+        #f1c40f,
+        #c0392b,
+        #2980b9,
+        #2ecc71,
+        #ecf0f1
+       );
+    background-size: 900% 250%;
+    animation: ani 18s linear infinite;
+} 
+
+@keyframes ani {
+    0%{
+        background-position: 0% 50%; 
+    }
+    50%{
+        background-position: 100% 50%; 
+    }
+    100%{
+         background-position: 0% 50%; 
+    }
+}
